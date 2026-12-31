@@ -40,9 +40,7 @@ Turns a plain-English problem into a verified LP/MILP and its optimal solution.
 
 `XGBoost` `statsmodels` `Optuna` `FastAPI` `APScheduler` `Streamlit`
 
-### [Deep-ML](https://github.com/madhavagrawal356-netizen/deep-ml) · [portfolio](https://madhavagrawal356-netizen.github.io/deep-ml/)
 
-**188** machine learning problems implemented by hand, from optimizers and convolutions to mixture-of-experts, with an interactive progress portfolio. Currently building **AlphaZero from scratch** (PUCT Monte Carlo Tree Search, a policy-value network, and self-play) for Connect-4.
 
 
 ## Toolkit

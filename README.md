@@ -44,11 +44,6 @@ Turns a plain-English problem into a verified LP/MILP and its optimal solution.
 
 **188** machine learning problems implemented by hand, from optimizers and convolutions to mixture-of-experts, with an interactive progress portfolio. Currently building **AlphaZero from scratch** (PUCT Monte Carlo Tree Search, a policy-value network, and self-play) for Connect-4.
 
-## Open source
-
-- **Merged** into [posit-dev/chatlas #544](https://github.com/posit-dev/chatlas/pull/544): `ChatOllama()` now defaults its base URL to `OLLAMA_BASE_URL`.
-- **In review** at [JdeRobot/PerceptionMetrics #737](https://github.com/JdeRobot/PerceptionMetrics/pull/737): show each image's own annotations in the detection dataset viewer.
-- **In review** at [Extralit/extralit #401](https://github.com/Extralit/extralit/pull/401): run the SDK unit tests without CI-only environment variables.
 
 ## Toolkit
 

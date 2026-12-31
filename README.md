@@ -1,6 +1,6 @@
 # Madhav Agrawal
 
-### Machine learning × operations research: I build systems that predict, then decide.
+### Machine learning × optimization: I build systems that predict, then decide.
 
 I work where deep learning meets mathematical optimization: language models that write and solve mathematical programs, neural forecasts that drive mixed-integer decisions, and probabilistic models that size real staffing plans. I care about evaluation that holds up (held-out test sets, leakage audits, grouped splits) and about shipping: deployed apps, tests, and CI.
 

@@ -4,10 +4,6 @@
 
 I work where deep learning meets mathematical optimization: language models that write and solve mathematical programs, neural forecasts that drive mixed-integer decisions, and probabilistic models that size real staffing plans. I care about evaluation that holds up (held-out test sets, leakage audits, grouped splits) and about shipping: deployed apps, tests, and CI.
 
-| **76.3%** | **1M+** | **Merged** | **188** |
-| :---: | :---: | :---: | :---: |
-| held-out NL4Opt accuracy with a local 8B model, nearly 2× the first version | hospital reports modeled across 5,172 US hospitals | open-source contribution to Posit's chatlas | ML problems solved from scratch |
-
 ## Featured work
 
 ### [NL2Opt](https://github.com/madhavagrawal356-netizen/nl2opt): an LLM-to-solver compiler for optimization · [**live app**](https://nl2opt-mk5mjmfpbpkpsdsxnjh4ma.streamlit.app/)
